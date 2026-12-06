@@ -422,7 +422,7 @@ class _AddRestaurantState extends State<AddRestaurant> {
         const SizedBox(height: 14),
         Text('Cuisine', style: Z.h(15)),
         const SizedBox(height: 10),
-        GridView.count(
+        GridView.count(padding: EdgeInsets.zero, 
           crossAxisCount: 3,
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),

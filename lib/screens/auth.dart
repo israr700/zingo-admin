@@ -153,7 +153,7 @@ class _TwoFactorState extends State<TwoFactor> {
           const Spacer(),
           Padding(
             padding: const EdgeInsets.fromLTRB(26, 0, 26, 20),
-            child: GridView.count(
+            child: GridView.count(padding: EdgeInsets.zero, 
               crossAxisCount: 3,
               shrinkWrap: true,
               physics: const NeverScrollableScrollPhysics(),

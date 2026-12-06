@@ -102,7 +102,7 @@ class _DashboardState extends State<Dashboard> {
           ),
         ),
         const SizedBox(height: 14),
-        GridView.count(
+        GridView.count(padding: EdgeInsets.zero, 
           crossAxisCount: 2,
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),

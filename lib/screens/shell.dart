@@ -52,13 +52,7 @@ class _AdminShellState extends State<AdminShell> {
         bottomNavigationBar: MorphNav(
           index: tab,
           onTap: (i) => setState(() => tab = i),
-          badges: [
-            0,
-            s.newOrders,
-            s.applicants.where((a) => a.state == 0).length,
-            s.rests.where((r) => r.state == 0).length,
-            s.openTickets,
-          ],
+          badges: [0, s.newOrders, s.applicants.where((a) => a.state == 0).length, 0, 0],
         ),
       ),
     );

@@ -48,7 +48,7 @@ class MoreTab extends StatelessWidget {
           ]),
         ),
         const SizedBox(height: 14),
-        GridView.count(
+        GridView.count(padding: EdgeInsets.zero, 
           crossAxisCount: 2,
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
@@ -497,7 +497,7 @@ class _BroadcastScreenState extends State<BroadcastScreen> {
       children: [
         Text('Audience', style: Z.h(15)),
         const SizedBox(height: 10),
-        GridView.count(
+        GridView.count(padding: EdgeInsets.zero, 
           crossAxisCount: 2,
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),

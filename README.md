@@ -18,6 +18,12 @@ live preview, support tickets + reply macros + resolve, reports, zones & fees
 with surge / maintenance mode, admin team, audit log, notifications, global
 search, about, sign out).
 
+## UPDATE to v1.1 (Termux) — new fonts, real map, fixed scooter, smooth transitions
+    cd ~ && rm -rf ~/.za && mkdir -p ~/.za && unzip -o "$(ls -t ~/storage/downloads/Zingo_Admin*.zip | head -1)" -d ~/.za && mkdir -p ~/zingo-admin && cd ~/zingo-admin && rm -rf lib assets tools .github pubspec.yaml && cp -r ~/.za/zingo_admin/. . && git config --global http.postBuffer 524288000 && ( [ -d .git ] || ( git init -b main && gh repo create zingo-admin --public --source=. ) ) ; git add -A && git commit -m "v1.1 international redesign" && git push -u origin main
+
+Then build + download:
+    cd ~/zingo-admin && sleep 8; R=$(gh run list -L 1 --json databaseId -q '.[0].databaseId') && gh run watch $R --exit-status && rm -rf ~/storage/downloads/zingo_admin_apk && gh run download $R -n app-apk -D ~/storage/downloads/zingo_admin_apk
+
 ## First time (Termux)
     cd ~ && rm -rf ~/zingo-admin ~/.za && mkdir -p ~/.za
     Z=$(ls -t ~/storage/downloads/Zingo_Admin*.zip | head -1) && unzip -o "$Z" -d ~/.za
