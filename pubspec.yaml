@@ -1,0 +1,16 @@
+name: zingo_admin
+description: Zingo Admin - food delivery UI/UX demo (Developed by Israr)
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
